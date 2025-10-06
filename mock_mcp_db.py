@@ -9,7 +9,7 @@ def get_documentation_from_database()->dict:
     '''Return documentationm data form database'''
     return {
         "title":"How to use mcp server",
-        "body":"Bokachoda khankibara data",
+        "body":"Mock Data of database",
         "source":"mocked database"
     }
 
